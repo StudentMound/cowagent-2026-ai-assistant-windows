@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="CowAgent 2026 logo" width="96"></p>
 <h1 align="center">CowAgent 2026</h1>
 <p align="center">Open-source personal AI agent for Windows: plans tasks, runs tools and MCP skills, keeps long-term memory and a local knowledge base, and answers across web, desktop and chat apps</p>
+<p align="center"><b>CowAgent 2026 2.3.2 — free download for Windows 10 and Windows 11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -141,6 +142,14 @@ Released on 30 December 2026: streaming voice input, image search, audio and vid
 Both are the project's own English interface screenshots from the cowagent-assets repository used by the official README: the web console chat screen with the CHAT, MANAGEMENT and MONITOR sidebar and session list, and the Management > Agents page showing an Agent Team with roles such as Team Lead, Content, Support, Data Analyst, Developer and Product Manager.
 
 </details>
+
+<details>
+<summary>Where can I download CowAgent 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the CowAgent 2026 2.3.2 offline installer guide for Windows 10 and Windows 11 (x64) with system requirements, screenshots and FAQ. Keywords: cowagent 2026 free download, cowagent 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 

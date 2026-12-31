@@ -1,5 +1,5 @@
-Changes in this build
+== 2.3.2 (2026-12-11) ==
 
-- sync with upstream
-- build fixes for Windows 11 24H2
-- minor cleanups
+- updated translations
+- updated codec mappings
+- fixed race in shutdown path
